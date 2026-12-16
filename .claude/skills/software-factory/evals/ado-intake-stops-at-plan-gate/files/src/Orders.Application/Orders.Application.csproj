@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net8.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <ItemGroup><PackageReference Include="MediatR" Version="12.2.0" /></ItemGroup>
+  <ItemGroup><ProjectReference Include="..\Orders.Domain\Orders.Domain.csproj" /></ItemGroup>
+</Project>

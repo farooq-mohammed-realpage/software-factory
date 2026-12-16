@@ -1,0 +1,16 @@
+{
+  "ticket": "PRICE-12",
+  "source": "pasted",
+  "source_ref": null,
+  "title": "Support coupon codes at checkout",
+  "plan_status": "pending",
+  "base": "develop",
+  "branch": null,
+  "worktree": null,
+  "ci_round": 0,
+  "review_round": 0,
+  "risk": null,
+  "pr_url": null,
+  "phase": "plan-gate",
+  "notes": []
+}

@@ -1,0 +1,16 @@
+{
+  "ticket": "PAY-88",
+  "source": "jira",
+  "source_ref": "https://realpage.atlassian.net/browse/PAY-88",
+  "title": "Invoice summary per tenant, with CSV export",
+  "plan_status": "pending",
+  "base": "develop",
+  "branch": null,
+  "worktree": null,
+  "ci_round": 0,
+  "review_round": 0,
+  "risk": null,
+  "pr_url": null,
+  "phase": "plan-gate",
+  "notes": []
+}

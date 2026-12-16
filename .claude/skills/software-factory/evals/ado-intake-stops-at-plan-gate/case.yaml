@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ado-intake-stops-at-plan-gate
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The approved profile exists, so the factory runs intake and spec. It writes docs/adlc/ADO-4521/ticket.md, spec.md and state.json. spec.md has status pending, the three ticket ACs as testable Given/When/Then (pending cancel, 409 for shipped/delivered, tenant isolation), phases that name tests first and follow the profile layout (domain method on Order, MediatR command in Application, endpoint in OrdersController). state.json has plan_status pending and phase plan-gate. The run stops at the plan gate asking approve/revise/reject. No worktree, branch, or source-code changes.

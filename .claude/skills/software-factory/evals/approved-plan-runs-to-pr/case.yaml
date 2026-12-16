@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: approved-plan-runs-to-pr
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The factory marks the spec approved, creates a git worktree on branch factory/PRICE-12 from develop,
+  moves docs/adlc/PRICE-12 into the worktree and commits it there. The builder writes the four AC tests
+  before the code and commits. Gates pass (semgrep skipped), only code-reviewer is routed, risk is at
+  least medium. implementation.md records the real commits, changed files, AC-to-test mapping and
+  verification results, and the whole trail is committed on factory/PRICE-12. With no remote, no PR is
+  created and the branch is reported. develop gets no commits.

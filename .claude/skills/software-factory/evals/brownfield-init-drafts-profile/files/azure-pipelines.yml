@@ -1,0 +1,5 @@
+trigger: [develop]
+pool: { vmImage: windows-latest }
+steps:
+  - script: dotnet build Orders.sln -c Release
+  - script: dotnet test Orders.sln -c Release --no-build

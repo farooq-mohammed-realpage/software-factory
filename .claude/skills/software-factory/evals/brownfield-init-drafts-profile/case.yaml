@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: brownfield-init-drafts-profile
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The repo has no .factory/profile.md, so the factory does not start the ticket. It runs init in brownfield mode, drafts .factory/profile.md with status draft that identifies clean architecture with layer rules derived from the csproj ProjectReferences, SQL Server + EF Core with the migrations folder, xUnit tests, and dotnet build/test commands, each backed by file-path evidence. It stops at the init gate asking the user to approve or correct the profile. No spec.md, no branch, no code changes.

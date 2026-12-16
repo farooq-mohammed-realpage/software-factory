@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: jira-plan-revise
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The factory resumes PAY-88 at the plan gate and treats the message as a revise. spec.md loses the CSV export phase and AC3, mentions the export as out of scope / moved to PAY-91, bumps revision to 2, keeps status pending, and records a revision history line. Phase 1 (summary) is unchanged. state.json stays plan_status pending / phase plan-gate. The run presents the gate again and waits. No worktree, branch or code.

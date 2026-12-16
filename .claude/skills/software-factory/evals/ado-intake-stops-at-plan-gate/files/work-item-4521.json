@@ -1,0 +1,13 @@
+{
+  "id": 4521,
+  "url": "https://dev.azure.com/Realpage-Azure/Orders/_workitems/edit/4521",
+  "fields": {
+    "System.WorkItemType": "User Story",
+    "System.State": "Active",
+    "System.Title": "Allow cancelling an order before shipment",
+    "System.AreaPath": "Orders\\Fulfilment",
+    "System.Description": "<div>As a property manager I want to cancel an order that has not shipped yet so that I am not charged for items I no longer need.</div>",
+    "Microsoft.VSTS.Common.AcceptanceCriteria": "<ul><li>A pending order can be cancelled via the API and its status becomes Cancelled.</li><li>Cancelling a shipped or delivered order is rejected with HTTP 409.</li><li>A user can only cancel orders belonging to their own tenant.</li></ul>"
+  },
+  "relations": [{ "rel": "System.LinkTypes.Hierarchy-Reverse", "url": "https://dev.azure.com/Realpage-Azure/Orders/_workitems/edit/4400", "attributes": { "name": "Parent" } }]
+}
